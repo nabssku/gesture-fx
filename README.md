@@ -1,6 +1,6 @@
 # Gesture FX
 
-Efek kamera dari gerakan tangan yang ikut beat lagu.
+Efek kamera dari gerakan tangan yang ikut beat lagu trend kau goreskan luka hati.
 
 | Gerakan | Efek |
 |---|---|
